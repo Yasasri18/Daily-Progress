@@ -52,3 +52,40 @@ print(a)
 b=str(input(b))
 print(b)
 print(type(b))
+
+OUTPUT:
+2
+<class 'int'>
+2 4
+4
+4 4.5
+4.5
+4.5 5.5
+ 5.5
+<class 'str'>
+5
+<class 'int'>
+2
+<class 'int'>
+2
+25.1
+<class 'float'>
+True
+<class 'bool'>
+Yashu
+<class 'str'>
+2 4
+4.0
+25.1 18.1
+ 18.1
+<class 'str'>
+2
+<class 'int'>
+Yashu
+2
+<class 'str'>
+2.5 4.5
+4.5
+Yashu RIYAA
+ RIYAA
+<class 'str'>
