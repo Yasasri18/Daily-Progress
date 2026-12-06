@@ -39,3 +39,18 @@ print(type(y))
 y[0]="Yasasri"
 print(y)
 #DICTIONARIES
+z={100:"Python",101:"Programming",102:"Language"}
+print(z)
+#SETS
+a={1,2,3}
+print("Original set:",a)
+a.add(4)
+print("after adding 4:",a)
+a.remove(3)
+print("remove adding 3:",a)
+a.update([5,6])
+print("update set:",a)
+
+
+
+
