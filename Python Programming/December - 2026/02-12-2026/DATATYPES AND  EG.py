@@ -51,6 +51,30 @@ print("remove adding 3:",a)
 a.update([5,6])
 print("update set:",a)
 
-
-
-
+OUTPUT:
+30
+<class 'int'>
+False
+<class 'bool'>
+2
+1
+1
+WELCOME
+WELCOME
+HOW
+     ARE
+         YOU?
+classes listened by "Yasasri" for 'Python' in a focused way
+<class 'str'>
+('Yasasri', 'Yashu', 'Yachuu')
+<class 'tuple'>
+('Yasasri', 'Yashu') Yashu
+<class 'tuple'>
+[10, 'Rishii krishna', 'Rishii', 'Tushii']
+<class 'list'>
+['Yasasri', 'Rishii krishna', 'Rishii', 'Tushii']
+{100: 'Python', 101: 'Programming', 102: 'Language'}
+Original set: {1, 2, 3}
+after adding 4: {1, 2, 3, 4}
+remove adding 3: {1, 2, 4}
+update set: {1, 2, 4, 5, 6}
