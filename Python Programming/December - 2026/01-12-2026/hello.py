@@ -44,5 +44,35 @@ print("branch:",branch)
 print("college:",college)
 print("subject:",subject)
 
+OUTPUT:
+Hello World!
+welcome to Python Programming
+------------------------
+Python is a high-level programming language
+Python is an interpreted language
+Python is a language which is easy to understand,and easy to learn
+Python is used in AI&ML
+Python is used in Data science
+------------------------
+Hello, Yasasri
+Hello,Yasasri
+Hello,Yasasri
+Name: P.Yasasri
+study: B-Tech 2nd year
+branch: CSE-AIML
+college: Maharaj vijayram gajapathi raj college of engineering
+subject: Python Programming
+Enter your name:YASASRI
+Enter your age:18
+Enter study:B-TECH 2ND YEAR
+Enter your branch:CSE-AIML
+Enter college name:MAHARAJ VIJAYRAM GAJAPATHI RAJ COLLEGE OF ENGINEERING
+Enter subject name:PYTHON
+Name: YASASRI
+study: B-TECH 2ND YEAR
+branch: CSE-AIML
+college: MAHARAJ VIJAYRAM GAJAPATHI RAJ COLLEGE OF ENGINEERING
+subject: PYTHON
+
 
 
