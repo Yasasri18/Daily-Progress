@@ -15,3 +15,8 @@ def sum(a, b):
 a = int(input("Enter a number: "))
 b = int(input("Enter another number: "))
 print(f"The sum of {a} and {b} is {sum(a, b)}")
+
+OUTPUT:
+Enter a number: 5
+Enter another number: 7
+The sum of 5 and 7 is:12
