@@ -1,0 +1,77 @@
+#TYPE CONVERSIONS
+# Integer to Float
+a = int(input("Enter an integer: "))
+b = float(a)
+print("Integer to float:", b)
+
+# Float to Integer
+c = float(input("Enter a float value: "))
+d = int(c)
+print("Float to int:", d)
+
+# Integer to String
+e = int(input("Enter an integer: "))
+f = str(e)
+print("Int to string:", f)
+
+# String to Integer
+g = input("Enter a number as a string: ")
+h = int(g)
+print("String to int:", h)
+
+# Float to String
+i = float(input("Enter a float value: "))
+j = str(i)
+print("Float to string:", j)
+
+# String to Float
+k = input("Enter decimal number as a string: ")
+l = float(k)
+print("String to float:", l)
+
+OUTPUT:
+Enter an integer: 4
+Integer to float: 4.0
+
+Enter a float value: 4.5
+Float to int: 4
+
+Enter an integer: 6
+Int to string: 6
+
+Enter a number as a string: 9
+String to int: 9
+
+Enter a float value: 9.5
+Float to string: 9.5
+
+Enter decimal number as a string: 9.85
+String to float: 9.85
+
+#TYPE CONVERSIONS
+#Implicit Type Casting
+a = 2.5
+b = 2.5
+c = a + b
+print("Value:", c)
+print("Data type:", type(c))
+OUTPUT:
+Value: 5.0
+Data type: <class 'float'>
+#Explicit Type Casting
+a = "10"
+b = 20
+c = int(a) + b
+print("Value:", c)
+print("Data type:", type(c))
+OUTPUT:
+Value: 30
+Data type: <class 'int'>
+####
+a = "25"
+c = int(a)
+print("Value:", c)
+print("Data type:", type(c))
+OUTPUT:
+Value: 25
+Data type: <class 'int'>
