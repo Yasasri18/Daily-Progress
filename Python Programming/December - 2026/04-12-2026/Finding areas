@@ -1,0 +1,83 @@
+#AREA OF RECTANGLE
+l = float(input("Enter length: "))
+b = float(input("Enter breadth: "))
+area = l * b
+print("Area of rectangle:", area)
+OUTPUT:
+Enter length: 10
+Enter breadth: 5
+Area of rectangle: 50.0
+
+#AREA OF SQUARE
+s = float(input("Enter side: "))
+area = s * s
+print("Area of square:", area)
+OUTPUT:
+Enter side: 5
+Area of square: 25.0
+
+#AREA OF CIRCLE
+import math
+r = float(input("Enter radius: "))
+area = math.pi * r * r
+print("Area of circle:", area)
+OUTPUT:
+Enter radius: 7
+Area of circle: 153.93804002589985
+
+#AREA OF TRIANGLE
+b = float(input("Enter base: "))
+h = float(input("Enter height: "))
+area = 0.5 * b * h
+print("Area of triangle:", area)
+OUTPUT:
+Enter base: 10
+Enter height: 5
+Area of triangle: 25.0
+
+#VOLUME OF CYLINDER
+import math
+r = float(input("Enter radius: "))
+h = float(input("Enter height: "))
+volume = math.pi * r * r * h
+print("Volume of cylinder:", volume)
+OUTPUT:
+Enter radius: 3
+Enter height: 7
+Volume of cylinder: 197.92033717615698
+
+#CIRCUMFERENCE OF CIRCLE
+import math
+r = float(input("Enter radius: "))
+c = 2 * math.pi * r
+print("Circumference of circle:", c)
+OUTPUT:
+Enter radius: 7
+Circumference of circle: 43.982297150257104
+
+#fahrenheit to celsius
+f = float(input("Enter temperature in Fahrenheit: "))
+c = (f - 32) * 5 / 9
+print("Temperature in Celsius:", c)
+OUTPUT:
+Enter temperature in Fahrenheit: 98.6
+Temperature in Celsius: 37.0
+
+#kilometers to meters
+km = float(input("Enter distance in kilometers: "))
+m = km * 1000
+print("Distance in meters:", m)
+OUTPUT:
+Enter distance in kilometers: 5
+Distance in meters: 5000.0
+
+#Kilograms to grams
+kg = float(input("Enter weight in kilograms: "))
+g = kg * 1000
+print("Weight in grams:", g)
+OUTPUT:
+Enter weight in kilograms: 5
+Weight in grams: 5000.0
+
+
+
