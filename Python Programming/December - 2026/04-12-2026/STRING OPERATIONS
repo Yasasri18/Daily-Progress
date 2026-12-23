@@ -1,0 +1,78 @@
+#ASCII VALUE
+ch = input("Enter a character: ")
+ascii_value = ord(ch)
+print("ASCII value of", ch, "is:", ascii_value)
+OUTPUT:
+Enter a character: A
+ASCII value of A is: 65
+
+#STRING OPERATIONS
+s1 = "YASASRI"
+s2 = "PENTA"
+
+# Concatenation
+print("Concatenation:", s1 + " " + s2)
+
+# Repetition
+print("Repetition:", s2 * 3)
+
+# Length
+print("Length:", len(s1))
+
+# Uppercase
+print("Uppercase:", s1.upper())
+
+# Lowercase
+print("Lowercase:", s1.lower())
+
+# Capitalize
+print("Capitalize:", s1.capitalize())
+
+# Replace
+print("Replace:", s1.replace("YASA", "RIYA"))
+
+# Find
+print("Find:", s1.find("AS"))
+
+# Count
+print("Count:", s1.count("A"))
+
+# Indexing
+print("Indexing:", s1[0])
+
+# Slicing
+print("Slicing:", s1[0:6])
+
+# Membership
+print("Membership:", "PENTA" in s2)
+
+# Startswith
+print("Starts with:", s1.startswith("YASA"))
+
+# Endswith
+print("Ends with:", s1.endswith("SRI"))
+
+# Strip
+s3 = "  YASASRI  "
+print("Strip:", s3.strip())
+
+
+
+
+
+OUTPUT:
+Concatenation: YASASRI PENTA
+Repetition: PENTAPENTAPENTA
+Length: 7
+Uppercase: YASASRI
+Lowercase: yasasri
+Capitalize: Yasasri
+Replace: RIYASRI
+Find: 2
+Count: 2
+Indexing: Y
+Slicing: YASASR
+Membership: True
+Starts with: True
+Ends with: True
+Strip: YASASRI
