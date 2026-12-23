@@ -1,0 +1,251 @@
+
+import numpy as np
+
+# 1. Create an Array
+a = np.array([10, 20, 30, 40, 50], dtype=np.float64)
+print("Original Array:", a)
+print("Data Type:", a.dtype)
+
+# 2. Zeros
+a2 = np.zeros(4, dtype=int)
+a3 = np.zeros((2, 3), dtype=int)
+print("Zeros:", a2)
+print("Zeros 2D:", a3)
+
+# 3. Ones
+a4 = np.ones(5)
+a5 = np.ones((2, 5), dtype=int)
+print("Ones:", a4)
+print("Ones 2D:", a5)
+
+# 4. Size
+a6 = np.array([5, 6, 7, 8])
+print("Array:", a6)
+print("Size:", a6.size)
+print("Bytes:", a6.nbytes)
+print("Item Size:", a6.itemsize)
+
+# 5. Arange
+a7 = np.arange(1, 20)
+a8 = np.arange(20, 30, 2)
+print("Arange:", a7)
+print("Arange:", a8)
+
+# 6. Full
+a9 = np.full(5, 7)
+a10 = np.full((3, 2), 8)
+print("Full:", a9)
+print("Full 2D:", a10)
+
+# 7. Empty
+a11 = np.empty((3, 3))
+print("Empty:", a11)
+
+# 8. Linspace
+a12 = np.linspace(2, 4, 5)
+print("Linspace:", a12)
+
+# 9. Logspace
+a13 = np.logspace(1, 3, 5)
+print("Logspace:", a13)
+
+# 10. Random Operations
+a14 = np.random.rand(2, 3)
+print("Random:", a14)
+
+a15 = np.random.randint(2, 15, 5)
+print("Random Integer:", a15)
+
+# 11. Check Data Type
+a16 = np.array([1, 2, 3, 4, 5])
+print("Data Type:", a16.dtype)
+
+# 12. Astype
+new_a = a16.astype(float)
+print("Type Conversion:", new_a)
+
+# 13. Indexing
+a17 = np.array([1, 2, 3, 4, 5, 6])
+print("Positive Indexing:", a17[0])
+print("Negative Indexing:", a17[-1])
+print("Indexing:", a17[2])
+print("Boolean Indexing:", a17[a17 > 3])
+
+# 14. Slicing
+a18 = np.array([10, 20, 30, 40, 50])
+print("Slicing:", a18[1:5])
+print("Slicing:", a18[1:5:2])
+print("Reverse:", a18[::-1])
+
+# 15. Array Properties
+a19 = np.array([1, 2, 3, 4, 5])
+print("Dimensions:", a19.ndim)
+print("Shape:", a19.shape)
+print("Size:", a19.size)
+print("Data Type:", a19.dtype)
+
+# 16. Arithmetic Operations
+a20 = np.array([1, 2, 3, 4, 5])
+a21 = np.array([5, 6, 7, 8, 9])
+
+print("Addition:", a20 + a21)
+print("Subtraction:", a20 - a21)
+print("Multiplication:", a20 * a21)
+print("Division:", a20 / a21)
+print("Exponentiation:", a20 ** a21)
+print("Add 5:", a20 + 5)
+print("Subtract 5:", a20 - 5)
+print("Multiply 5:", a20 * 5)
+
+# 17. Mathematical Operations
+a22 = np.array([10, 20, 30, 40, 50, 60])
+print("Sum:", np.sum(a22))
+print("Minimum:", np.min(a22))
+print("Maximum:", np.max(a22))
+print("Mean:", np.mean(a22))
+print("Standard Deviation:", np.std(a22))
+print("Variance:", np.var(a22))
+
+#MODE
+import numpy as np
+from scipy import stats
+a = np.array([10, 20, 20, 30, 40, 20])
+print("Mode:", stats.mode(a, keepdims=True).mode[0])
+
+# 18. Reshape
+a23 = np.array([1, 2, 3, 4, 5, 6])
+print("Reshape:", a23.reshape(2, 3))
+
+# 19. Sorting
+a24 = np.array([40, 10, 50, 20, 30, 60])
+print("Sorting:", np.sort(a24))
+
+# 20. Ravel
+a25 = np.array([[1, 2], [3, 4]])
+print("Ravel:", a25.ravel())
+
+# 21. Flatten
+a26 = np.array([[1, 2], [3, 4]])
+print("Flatten:", a26.flatten())
+
+# 22. Comparison Operations
+a27 = np.array([10, 20, 30, 40, 50])
+print("Greater than 25:", a27[a27 > 25])
+print("Equal to 30:", a27[a27 == 30])
+print("Less than 40:", a27[a27 < 40])
+
+# 23. Concatenation
+a28 = np.array([1, 2, 3])
+a29 = np.array([4, 5, 6])
+a30 = np.concatenate([a28, a29])
+print("Concatenation:", a30)
+
+# 24. Unique Elements
+a31 = np.array([1, 2, 3, 3, 4])
+print("Unique Elements:", np.unique(a31))
+
+# 25. Append
+a32 = np.array([10, 20, 30, 40])
+b = np.append(a32, 50)
+print("Append:", b)
+
+# 26. Insert
+a33 = np.array([10, 20, 30])
+b = np.insert(a33, 1, 15)
+print("Insert:", b)
+
+# 27. Delete
+a34 = np.array([10, 20, 30, 40])
+b = np.delete(a34, 1)
+print("Delete:", b)
+
+OUTPUT:
+Original Array: [10. 20. 30. 40. 50.]
+Data Type: float64
+
+Zeros: [0 0 0 0]
+Zeros 2D:
+[[0 0 0]
+ [0 0 0]]
+
+Ones: [1. 1. 1. 1. 1.]
+Ones 2D:
+[[1 1 1 1 1]
+ [1 1 1 1 1]]
+
+Array: [5 6 7 8]
+Size: 4
+Bytes: 32
+Item Size: 8
+
+Arange: [ 1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19]
+Arange: [20 22 24 26 28]
+
+Full: [7 7 7 7 7]
+Full 2D:
+[[8 8]
+ [8 8]
+ [8 8]]
+
+Linspace: [2.  2.5 3.  3.5 4. ]
+Logspace: [  10.          31.6227766  100.         316.227766 1000.       ]
+
+Data Type: int64
+Type Conversion: [1. 2. 3. 4. 5.]
+
+Positive Indexing: 1
+Negative Indexing: 6
+Indexing: 3
+Boolean Indexing: [4 5 6]
+
+Slicing: [20 30 40 50]
+Slicing: [20 40]
+Reverse: [50 40 30 20 10]
+
+Dimensions: 1
+Shape: (5,)
+Size: 5
+Data Type: int64
+
+Addition: [ 6  8 10 12 14]
+Subtraction: [-4 -4 -4 -4 -4]
+Multiplication: [ 5 12 21 32 45]
+Division: [0.2 0.33333333 0.42857143 0.5 0.55555556]
+Exponentiation: [1 64 2187 65536 1953125]
+Add 5: [ 6  7  8  9 10]
+Subtract 5: [-4 -3 -2 -1  0]
+Multiply 5: [ 5 10 15 20 25]
+
+Sum: 210
+Minimum: 10
+Maximum: 60
+Mean: 35.0
+Standard Deviation: 17.07825127659933
+Variance: 291.6666666666667
+
+Mode: 20
+
+Reshape:
+[[1 2 3]
+ [4 5 6]]
+
+Sorting: [10 20 30 40 50 60]
+
+Ravel: [1 2 3 4]
+Flatten: [1 2 3 4]
+
+Greater than 25: [30 40 50]
+Equal to 30: [30]
+Less than 40: [10 20 30]
+
+Concatenation: [1 2 3 4 5 6]
+
+Unique Elements: [1 2 3 4]
+
+Append: [10 20 30 40 50]
+
+Insert: [10 15 20 30]
+
+Delete: [10 30 40]
+
+
