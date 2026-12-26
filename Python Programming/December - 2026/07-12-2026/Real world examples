@@ -1,0 +1,19 @@
+1. Simple Interest
+Question: A person named Krishna lent an amount of ₹5,00,000 to Ramanujan for a period of two years at an annual rate of interest of 12.5%.
+Write a Python program to calculate the simple interest earned by Krishna.
+Program:
+p=float(input("Enter principal ammount:"))
+r=float(input("Enter annual rate of interest:"))
+t=float(input("Enter Time of years:"))
+SI=(p*r*t)/100
+print("Simple Interest:",SI)
+OUTPUT:
+Enter principal amount: 500000
+Enter annual rate of interest: 12.5
+Enter time in years: 2
+Simple Interest: 125000.0
+
+2.
+
+
+
