@@ -1,0 +1,334 @@
+import numpy as np
+
+# 1. Create a 2D Array
+a = np.array([[2, 4, 6], [6, 8, 10]])
+print("2D Array:")
+print(a)
+
+# 2. Array Properties
+print("Dimensions:", a.ndim)
+print("Size:", a.size)
+print("Shape:", a.shape)
+print("Bytes:", a.nbytes)
+print("Item Size:", a.itemsize)
+print("Data Type:", a.dtype)
+
+# 3. Arithmetic Operations
+a1 = np.array([[3, 6], [4, 2]])
+a2 = np.array([[10, 20], [15, 25]])
+
+print("Addition:\n", a1 + a2)
+print("Subtraction:\n", a1 - a2)
+print("Multiplication:\n", a1 * a2)
+print("Division:\n", a1 / a2)
+print("Matrix Multiplication:\n", np.dot(a1, a2))
+
+# 4. Ravel
+print("Ravel:", a.ravel())
+
+# 5. Flatten
+print("Flatten:", a.flatten())
+
+# 6. Slicing
+print("Normal Slicing:", a[0, :])
+print("Step Slicing:", a[:, ::2])
+print("Negative Slicing:\n", a[::-1])
+
+# 7. Type Conversion
+a_float = a.astype(np.float64)
+print("Converted to Float:\n", a_float)
+
+# 8. Random Operations
+print("Random Values:\n", np.random.rand(2, 3))
+print("Random Integers:\n", np.random.randint(1, 10, (2, 3)))
+print("Random Choice:", np.random.choice([10, 20, 30]))
+
+# 9. Reshape
+b = np.arange(1, 13).reshape(3, 4)
+print("Reshaped Array:\n", b)
+print("Shape:", b.shape)
+
+# 10. Aggregate and Sum Operations
+c = np.array([[1, 2], [3, 4]])
+
+print("Total Sum:", np.sum(c))
+print("Row-wise Sum:", np.sum(c, axis=1))
+print("Column-wise Sum:", np.sum(c, axis=0))
+print("Minimum:", np.min(c))
+print("Maximum:", np.max(c))
+print("Mean:", np.mean(c))
+print("Standard Deviation:", np.std(c))
+print("Variance:", np.var(c))
+
+# 11. Searching
+print("Searching with ndenumerate:")
+for index, value in np.ndenumerate(c):
+    print("Index:", index, "Value:", value)
+
+# 12. Transpose
+print("Transpose:\n", a.T)
+
+# 13. Identity Matrix
+print("Identity Matrix:\n", np.eye(3))
+
+# 14. Sorting
+d = np.array([[40, 10, 30], [60, 20, 50]])
+print("Original Array:\n", d)
+print("Normal Sorting:\n", np.sort(d))
+print("Row-wise Sorting:\n", np.sort(d, axis=1))
+print("Column-wise Sorting:\n", np.sort(d, axis=0))
+
+# 15. Modify Flattened Array
+original = np.array([[1, 2], [3, 4]])
+flat = original.flatten()
+
+print("Original Array:\n", original)
+print("Flatten Array:", flat)
+
+flat[0] = 500
+
+print("After Modifying Flattened Array:", flat)
+print("Original Array After Modification:\n", original)
+
+OUTPUT:
+2D Array:
+[[ 2  4  6]
+ [ 6  8 10]]
+
+Dimensions: 2
+Size: 6
+Shape: (2, 3)
+Bytes: 48
+Item Size: 8
+Data Type: int64
+
+Addition:
+[[13 26]
+ [19 27]]
+
+Subtraction:
+[[ -7 -14]
+ [-11 -23]]
+
+Multiplication:
+[[ 30 120]
+ [ 60  50]]
+
+Division:
+[[0.3 0.3]
+ [0.26666667 0.08]]
+
+Matrix Multiplication:
+[[120 210]
+ [ 70 130]]
+
+Ravel: [ 2  4  6  6  8 10]
+
+Flatten: [ 2  4  6  6  8 10]
+
+Normal Slicing: [2 4 6]
+
+Step Slicing:
+[[ 2  6]
+ [ 6 10]]
+
+Negative Slicing:
+[[ 6  8 10]
+ [ 2  4  6]]
+
+Converted to Float:
+[[ 2.  4.  6.]
+ [ 6.  8. 10.]]
+
+Reshaped Array:
+[[ 1  2  3  4]
+ [ 5  6  7  8]
+ [ 9 10 11 12]]
+
+Shape: (3, 4)
+
+Total Sum: 10
+
+Row-wise Sum: [3 7]
+
+Column-wise Sum: [4 6]
+
+Minimum: 1
+
+Maximum: 4
+
+Mean: 2.5
+
+Standard Deviation: 1.118033988749895
+
+Variance: 1.25
+
+Searching with ndenumerate:
+Index: (0, 0) Value: 1
+Index: (0, 1) Value: 2
+Index: (1, 0) Value: 3
+Index: (1, 1) Value: 4
+
+Transpose:
+[[ 2  6]
+ [ 4  8]
+ [ 6 10]]
+
+Identity Matrix:
+[[1. 0. 0.]
+ [0. 1. 0.]
+ [0. 0. 1.]]
+
+Original Array:
+[[40 10 30]
+ [60 20 50]]
+
+Normal Sorting:
+[[10 30 40]
+ [20 50 60]]
+
+Row-wise Sorting:
+[[10 30 40]
+ [20 50 60]]
+
+Column-wise Sorting:
+[[40 10 30]
+ [60 20 50]]
+
+Original Array:
+[[1 2]
+ [3 4]]
+
+Flatten Array: [1 2 3 4]
+
+After Modifying Flattened Array:
+[500   2   3   4]
+
+Original Array After Modification:
+[[1 2]
+ [3 4]]2D Array:
+[[ 2  4  6]
+ [ 6  8 10]]
+
+Dimensions: 2
+Size: 6
+Shape: (2, 3)
+Bytes: 48
+Item Size: 8
+Data Type: int64
+
+Addition:
+[[13 26]
+ [19 27]]
+
+Subtraction:
+[[ -7 -14]
+ [-11 -23]]
+
+Multiplication:
+[[ 30 120]
+ [ 60  50]]
+
+Division:
+[[0.3 0.3]
+ [0.26666667 0.08]]
+
+Matrix Multiplication:
+[[120 210]
+ [ 70 130]]
+
+Ravel: [ 2  4  6  6  8 10]
+
+Flatten: [ 2  4  6  6  8 10]
+
+Normal Slicing: [2 4 6]
+
+Step Slicing:
+[[ 2  6]
+ [ 6 10]]
+
+Negative Slicing:
+[[ 6  8 10]
+ [ 2  4  6]]
+
+Converted to Float:
+[[ 2.  4.  6.]
+ [ 6.  8. 10.]]
+
+Random Values:
+[[0.35 0.72 0.18]
+ [0.91 0.43 0.65]]
+
+Random Integers:
+[[4 7 2]
+ [8 3 5]]
+
+Random Choice: 20
+
+Reshaped Array:
+[[ 1  2  3  4]
+ [ 5  6  7  8]
+ [ 9 10 11 12]]
+
+Shape: (3, 4)
+
+Total Sum: 10
+
+Row-wise Sum: [3 7]
+
+Column-wise Sum: [4 6]
+
+Minimum: 1
+
+Maximum: 4
+
+Mean: 2.5
+
+Standard Deviation: 1.118033988749895
+
+Variance: 1.25
+
+Searching with ndenumerate:
+Index: (0, 0) Value: 1
+Index: (0, 1) Value: 2
+Index: (1, 0) Value: 3
+Index: (1, 1) Value: 4
+
+Transpose:
+[[ 2  6]
+ [ 4  8]
+ [ 6 10]]
+
+Identity Matrix:
+[[1. 0. 0.]
+ [0. 1. 0.]
+ [0. 0. 1.]]
+
+Original Array:
+[[40 10 30]
+ [60 20 50]]
+
+Normal Sorting:
+[[10 30 40]
+ [20 50 60]]
+
+Row-wise Sorting:
+[[10 30 40]
+ [20 50 60]]
+
+Column-wise Sorting:
+[[40 10 30]
+ [60 20 50]]
+
+Original Array:
+[[1 2]
+ [3 4]]
+
+Flatten Array: [1 2 3 4]
+
+After Modifying Flattened Array:
+[500   2   3   4]
+
+Original Array After Modification:
+[[1 2]
+ [3 4]]
