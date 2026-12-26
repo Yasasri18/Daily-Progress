@@ -13,7 +13,154 @@ Enter annual rate of interest: 12.5
 Enter time in years: 2
 Simple Interest: 125000.0
 
-2.
+2.2. Gross Salary Calculation
+Question: An employee is drawing a salary from an organization. The salary components consist of Basic Salary (BS),
+Direct alivance (DA), and House Rent Alivance (HRA). Calculate the gross salary if the basic salary is ₹30,000, 
+DA is 10% of basic salary and HRA is 10% of basic salary.
+Program:
+BS = 30000
+DA = (10 / 100) * BS
+HRA = (10 / 100) * BS
+gross salary = BS+DA+HRA
+
+print("Basic Salary:", BS)
+print("Direct alivance:", DA)
+print("House Rent Alivance:", HRA)
+print("Gross Salary:", gross salary)
+OUTPUT:
+Basic Salary: 30000
+Direct alivance: 3000.0
+House Rent Allowance: 3000.0
+Gross Salary: 36000.0
+
+3. Shopping Bill with GST
+Question: A person went to a shop and bought 2 watches, 5 shirts and 1 pair of shoes. Each watch costs ₹5,000, 
+each shirt costs ₹2,500 and the cost of shoes is ₹2,999. Write a Python program to generate the shopping bill after adding GST of 18%.
+PROGRAM:
+watches = int(input("Enter number of watches: "))
+shirts = int(input("Enter number of shirts: "))
+shoes = int(input("Enter number of shoes: "))
+
+watch_price = 5000
+shirt_price = 2500
+shoe_cost = 2999
+
+watch_total = watches * watch_price
+shirt_total = shirts * shirt_price
+shoe_total = shoes * shoe_cost
+
+total = watch_total + shirt_total + shoe_total
+
+gst = total * 18 / 100
+
+grand_total = total + gst
+
+print("\n----- Shopping Bill -----")
+print("Watches:", watch_total)
+print("Shirts:", shirt_total)
+print("Shoes:", shoe_total)
+print("Total Amount:", total)
+print("GST (18%):", gst)
+print("Grand Total:", grand_total)
+OUTPUT:
+----- Shopping Bill -----
+Watches: 10000
+Shirts: 12500
+Shoes: 2999
+Total Amount: 25499
+GST (18%): 4589.82
+Grand Total: 30088.82
+
+4. Membership Operators
+Question: A person has collected 10 engineering books in a list. Write a Python program to check whether a given book is available in the 
+collected list or not using membership operators.
+Program:
+books = ["Python", "Java", "DBMS", "C", "C++",
+         "Operating Systems", "Data Structures",
+         "Computer Networks", "AI", "Machine Learning"]
+
+book = input("Enter book name to search: ")
+
+if book in books:
+    print("Book is available in collected list")
+else:
+    print("Book is not available in collected list")
+OUTPUT:
+Enter book name to search: Python
+Book is available in collected list
+
+Enter book name to search: HTML
+Book is not available in collected list
+
+5. NumPy – Student Marks and Revaluation
+Question: Write a Python program to store the marks of a student in five subjects using a 1D NumPy array and print the maximum subject
+marks, total marks and percentage obtained by the student. After the results, the student applied for revaluation and received 
+10 extra marks in the second subject and 3 extra marks in the fourth subject.Recalculate the maximum marks, 
+total marks and percentage after revaluation.
+Program:
+import numpy as np
+
+marks = np.array([
+    int(input("Enter 1st subject marks: ")),
+    int(input("Enter 2nd subject marks: ")),
+    int(input("Enter 3rd subject marks: ")),
+    int(input("Enter 4th subject marks: ")),
+    int(input("Enter 5th subject marks: "))
+])
+
+print("\nOriginal Marks:", marks)
+
+maximum = np.max(marks)
+total = np.sum(marks)
+percentage = (total / 500) * 100
+
+print("\nOriginal Results:")
+print("Maximum Marks:", maximum)
+print("Total Marks:", total)
+print("Percentage:", percentage)
+
+print("\nRevaluation")
+
+marks[1] = marks[1] + 10
+marks[3] = marks[3] + 3
+
+new_max = np.max(marks)
+new_total = np.sum(marks)
+new_percentage = (new_total / 500) * 100
+
+print("Revaluation Marks:", marks)
+print("Maximum Marks:", new_max)
+print("Total Marks:", new_total)
+print("Revaluation Percentage:", new_percentage)
+
+OUTPUT:
+Original Marks: [80 70 90 85 75]
+
+Original Results:
+Maximum Marks: 90
+Total Marks: 400
+Percentage: 80.0
+
+Revaluation
+Revaluation Marks: [80 80 90 88 75]
+Maximum Marks: 90
+Total Marks: 413
+Revaluation Percentage: 82.6
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
